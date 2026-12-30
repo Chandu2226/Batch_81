@@ -34,8 +34,7 @@ public class Factors {
 	 n =sc.nextInt();
 	 System.out.println("Enter the end number");
 	 n1 =sc.nextInt();
-	 int result = factors(n,n1);
-	 System.out.println("sum"+result);
+	 factors(n,n1);
 	
 	
 		
